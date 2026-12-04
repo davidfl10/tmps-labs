@@ -1,0 +1,10 @@
+{
+  "preCommitCommands": [
+    "dotnet format Lab3/DanceSchool.slnx --verify-no-changes",
+    "dotnet build Lab3/DanceSchool.slnx --nologo",
+    "dotnet test Lab3/DanceSchool.slnx --nologo --no-build",
+    "dotnet format Lab4/DanceSchool.slnx --verify-no-changes",
+    "dotnet build Lab4/DanceSchool.slnx --nologo",
+    "dotnet test Lab4/DanceSchool.slnx --nologo --no-build"
+  ]
+}
